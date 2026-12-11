@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RedPay</title><style>
+:root{--bg:#080808;--card:#151515;--card2:#1b1b1b;--line:#292929;--muted:#96969c;--text:#fafafa;--red:#f32935;--red2:#ff3b45;--green:#2dd49b;--blue:#299fd5;--purple:#9e70ff;--orange:#ed9635}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{width:100%;max-width:410px;min-height:100vh;margin:auto;padding:0 14px 88px}.top{display:flex;justify-content:space-between;align-items:center;padding:13px 2px 10px}.brand{display:flex;align-items:center;gap:8px;font-weight:900;letter-spacing:-.4px}.brand i{font-style:italic;font-size:20px;color:var(--red)}.brand span{font-size:17px}.iconbtn{border:0;background:var(--card2);color:#ddd;border-radius:50%;height:34px;width:34px;display:grid;place-items:center}.iconbtn svg,.nav svg{width:18px;height:18px}.section{margin-top:13px}.eyebrow{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1.1px;font-weight:800}.title{font-size:24px;margin:4px 0 0;font-weight:900}.muted{color:var(--muted)}.card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1a1a1a,#101010);padding:16px}.balance{background:linear-gradient(135deg,#581015,#1b090a 75%);border:1px solid #7e2027;box-shadow:0 0 30px -14px #fa2938}.balance .amount{font-size:31px;font-weight:900;margin:4px 0 14px}.balance .small{color:#ddb8ba;font-size:11px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.primary,.danger{border:0;border-radius:14px;background:var(--red);color:white;padding:13px;font-weight:800}.secondary{border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:14px;padding:13px;font-weight:800}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.quick{display:flex;flex-direction:column;align-items:center;gap:7px;border:1px solid var(--line);border-radius:13px;background:#121212;color:var(--text);padding:11px 3px;font-size:10px;font-weight:700}.quick .bubble{height:31px;width:31px;border-radius:10px;display:grid;place-items:center}.red{background:#5a151b;color:#ff646c}.blue{background:#12364c;color:#64c8ff}.green{background:#123a2e;color:#60e1b2}.purple{background:#30204c;color:#bd9dff}.orange{background:#49301b;color:#ffb35d}.promo{height:112px;position:relative;overflow:hidden;background:linear-gradient(90deg,#271012,#381417);border-color:#762329}.promo:after{content:"";position:absolute;right:-10px;top:-35px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,#c92b36 0,#4a1014 52%,transparent 70%);opacity:.65}.promo h3{position:relative;z-index:1;margin:0;font-size:14px;max-width:180px}.promo p{position:relative;z-index:1;color:#d09b9e;font-size:11px;max-width:190px;margin:7px 0}.dots{text-align:center;color:var(--red);font-size:12px;letter-spacing:3px}.tx{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #252525}.tx:last-child{border-bottom:0}.tx .circle{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:#291114;color:#ff7077}.tx .desc{flex:1}.tx strong{display:block;font-size:12px}.tx small{color:var(--muted);font-size:10px}.tx b{font-size:12px}.credit{color:var(--green)}.debit{color:#ff6870}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(410px,100%);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:#0d0d0dee;backdrop-filter:blur(12px);padding:8px 8px 10px;z-index:5}.nav{border:0;background:none;color:#777;display:grid;justify-items:center;gap:3px;font-size:9px}.nav.active{color:#ff5660}.form{display:grid;gap:12px}.label{display:grid;gap:6px;font-size:11px;font-weight:800}.input,.select,.textarea{width:100%;border:1px solid #333;border-radius:12px;background:#202020;color:#fff;padding:12px;outline:0}.input:focus,.select:focus,.textarea:focus{border-color:var(--red)}.auth{min-height:100vh;display:flex;justify-content:center;padding:0 16px}.authbox{width:100%;max-width:360px}.logo{height:96px;width:84px;margin:auto;background:linear-gradient(145deg,#4d0e11,#150909);border-radius:0 0 18px 18px;display:grid;place-items:center;box-shadow:0 0 34px #df202c44}.logo b{font-size:45px;color:var(--red);font-style:italic}.trust{text-align:center;color:var(--muted);font-size:11px;margin:17px 0 26px}.tabs{display:grid;grid-template-columns:1fr 1fr;background:#181818;border:1px solid #303030;border-radius:12px;padding:3px;margin:20px 0}.tabs button{border:0;background:none;color:#aaa;padding:10px;border-radius:10px}.tabs .active{background:#fff;color:#111;font-weight:800}.check{font-size:10px;color:var(--muted);display:flex;gap:7px;line-height:1.4}.check a{color:var(--red)}.secure{text-align:center;background:#171717;color:#888;padding:10px;border-radius:11px;font-size:10px;margin-top:15px}.list{display:grid;gap:8px}.listrow{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);background:var(--card);padding:14px;border-radius:14px}.profilehead{display:flex;align-items:center;gap:12px}.avatar{height:55px;width:55px;border-radius:50%;display:grid;place-items:center;background:#55151c;color:#ff727a;font-size:22px;font-weight:900}.faq{border:1px solid var(--line);border-radius:13px;background:var(--card);padding:14px}.faq summary{font-weight:800;cursor:pointer;font-size:12px}.faq p{color:var(--muted);font-size:11px;line-height:1.6;margin-bottom:0}.toast{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:#282828;border:1px solid #555;border-radius:10px;padding:11px 15px;font-size:11px;z-index:20;display:none}.toast.show{display:block}.back{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:#bbb;padding:0;margin-bottom:6px}
+</style></head><body><div id="root"></div><div id="toast" class="toast"></div>
+<script>
+const $=s=>document.querySelector(s),root=$('#root'),toast=$('#toast');
+
+const STORAGE_KEY='redpay_user_v2';
+const BALANCE_KEY='redpay_balance_v2';
+const TX_KEY='redpay_transactions_v2';
+const RPC_CODE='Rpc202011';
+
+const esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function getUser(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'null')}catch(e){return null}}
+function setUser(u){localStorage.setItem(STORAGE_KEY,JSON.stringify(u))}
+function getBalance(){const n=Number(localStorage.getItem(BALANCE_KEY));return Number.isFinite(n)?n:190000}
+function setBalance(n){localStorage.setItem(BALANCE_KEY,String(Math.max(0,n)))}
+function getTx(){try{return JSON.parse(localStorage.getItem(TX_KEY)||'[]')}catch(e){return []}}
+function addTx(t){const a=getTx();a.unshift({...t,at:new Date().toISOString()});localStorage.setItem(TX_KEY,JSON.stringify(a))}
+function money(n){return '₦'+Number(n||0).toLocaleString('en-NG',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function notify(x){toast.textContent=x;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function icon(name){const d={home:'⌂',user:'◉',support:'?',history:'↻',wallet:'₦',gift:'★',card:'▣',community:'◎',bill:'▤',rpc:'R',arrow:'‹'};return d[name]||'•'}
+
+function header(title='RedPay'){
+  return `<header class="top"><div class="brand"><i>R</i><span>${title}</span></div><button class="iconbtn" onclick="go('/profile')">◉</button></header>`
+}
+function bottom(active='home'){
+  return `<nav class="bottom">
+    <button class="nav ${active==='home'?'active':''}" onclick="go('/')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg>Home</button>
+    <button class="nav ${active==='history'?'active':''}" onclick="go('/history')">↻<span>History</span></button>
+    <button class="nav ${active==='support'?'active':''}" onclick="go('/support')">?<span>Support</span></button>
+    <button class="nav ${active==='profile'?'active':''}" onclick="go('/profile')">◉<span>Profile</span></button>
+  </nav>`
+}
+function page(html,active){root.innerHTML=`<main class="app">${html}</main>${bottom(active)}`}
+
+function auth(){
+  const hasUser=!!getUser();
+  let sign=location.hash!=='#signin';
+  if(!hasUser) sign=true;
+
+  root.innerHTML=`<main class="auth"><section class="authbox">
+    <div class="logo"><b>R</b></div>
+    <div class="trust">◉ &nbsp;Secure account access</div>
+    <h1 class="title">${sign?'Create your account':'Welcome back'}</h1>
+    <p class="muted">${sign?'Sign up to continue.':'Sign in with the details you used to register.'}</p>
+    ${hasUser?`<div class="tabs">
+      <button class="${sign?'active':''}" onclick="location.hash='signup';auth()">Sign Up</button>
+      <button class="${!sign?'active':''}" onclick="location.hash='signin';auth()">Sign In</button>
+    </div>`:''}
+    <form class="form" onsubmit="submitAuth(event,${sign})">
+      ${sign?`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <label class="label">First Name<input id="firstName" class="input" placeholder="John" required></label>
+        <label class="label">Last Name<input id="lastName" class="input" placeholder="Doe" required></label>
+      </div>
+      <label class="label">Phone Number<input id="phone" class="input" inputmode="tel" placeholder="08012345678" required></label>`:''}
+      <label class="label">Email<input id="email" type="email" class="input" placeholder="john@example.com" required></label>
+      <label class="label">Password<input id="password" type="password" class="input" placeholder="Enter password" minlength="6" required></label>
+      ${sign?`<label class="check"><input id="terms" type="checkbox" required><span>I agree to the account terms.</span></label>`:
+      `<button type="button" class="back" onclick="notify('Please contact support if you need help accessing your account')" style="justify-content:flex-end;color:var(--red)">Need help?</button>`}
+      <button class="primary">${sign?'Create Account':'Sign In'}</button>
+    </form>
+    <div class="secure">◉ &nbsp;Your account information is stored locally on this device.</div>
+  </section></main>`
+}
+function submitAuth(e,sign){
+  e.preventDefault();
+  const email=$('#email').value.trim().toLowerCase();
+  const password=$('#password').value;
+  if(sign){
+    const user={
+      id:'RP'+Math.floor(10000000+Math.random()*90000000),
+      firstName:$('#firstName').value.trim(),
+      lastName:$('#lastName').value.trim(),
+      phone:$('#phone').value.trim(),
+      email,password,
+      createdAt:new Date().toISOString()
+    };
+    if(!user.firstName||!user.lastName||!user.phone){notify('Please complete all required fields');return}
+    setUser(user);
+    setBalance(190000);
+    addTx({type:'credit',title:'Account signup',amount:190000});
+    showBonus();
+  }else{
+    const user=getUser();
+    if(!user){location.hash='signup';auth();return}
+    if(email===user.email && password===user.password){
+      location.hash='/';
+      route();
+      notify('Login successful');
+    }else notify('Email or password is incorrect');
+  }
+}
+function showBonus(){
+  root.innerHTML=`<main class="auth"><section class="authbox">
+    <div class="card" style="margin-top:20vh;text-align:center;border-color:#7e2027">
+      <div style="font-size:44px;margin-bottom:8px">🎉</div>
+      <div class="eyebrow">Account created</div>
+      <h1 class="title" style="font-size:26px">Welcome, ${esc(getUser().firstName)}!</h1>
+      <p class="muted">Your starting wallet balance is</p>
+      <div style="font-size:34px;font-weight:900;margin:12px 0;color:#fff">${money(getBalance())}</div>
+      <p class="muted" style="font-size:11px">Continue to open your dashboard.</p>
+      <button class="primary" style="width:100%;margin-top:10px" onclick="go('/')">Continue</button>
+    </div>
+  </section></main>`
+}
+
+function dashboard(){
+  const u=getUser(), name=u?u.firstName:'User';
+  page(`${header()}<section class="section"><div class="eyebrow">Welcome back</div><h1 class="title">Hello, ${esc(name)}</h1></section>
+  <section class="section card balance"><div class="small">Available balance</div><div class="amount">${money(getBalance())}</div>
+    <div class="actions"><button class="primary" onclick="go('/withdraw')">Withdraw</button><button class="secondary" onclick="go('/buy-rpc')">Buy RPC</button></div>
+  </section>
+  <section class="section"><div class="eyebrow" style="margin-bottom:8px">Quick actions</div><div class="grid3">
+    <button class="quick" onclick="go('/buy-rpc')"><span class="bubble red">R</span>Buy RPC</button>
+    <button class="quick" onclick="go('/withdraw')"><span class="bubble green">₦</span>Withdraw</button>
+    <button class="quick" onclick="go('/history')"><span class="bubble orange">↻</span>History</button>
+    <button class="quick" onclick="go('/support')"><span class="bubble red">?</span>Support</button>
+  </div></section>
+  <section class="section card promo"><h3>Manage your wallet<br>with <span style="color:var(--red2)">RedPay</span></h3><p>Review your balance and account activity.</p><div class="dots">● ○ ○</div></section>
+  <section class="section"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px"><div class="eyebrow">Recent activity</div><button class="back" onclick="go('/history')" style="color:var(--red)">View all ›</button></div>
+    <div class="card">${getTx().slice(0,3).map(t=>`<div class="tx"><span class="circle">${t.type==='credit'?'+':'↗'}</span><div class="desc"><strong>${esc(t.title)}</strong><small>${new Date(t.at).toLocaleString()}</small></div><b class="${t.type==='credit'?'credit':'debit'}">${t.type==='credit'?'+':'-'}${money(t.amount)}</b></div>`).join('')||'<div class="muted">No activity yet.</div>'}</div>
+  </section>`,'home')
+}
+
+function sub(title,body,active='home'){
+  page(`${header()}<section class="section"><button class="back" onclick="go('/')">‹ Back</button><h1 class="title">${title}</h1><p class="muted">${body}</p></section>`,active)
+}
+
+function withdraw(){
+  const u=getUser();
+  page(`${header()}<section class="section"><button class="back" onclick="go('/')">‹ Back</button><div class="eyebrow">Wallet</div><h1 class="title">Withdraw</h1><p class="muted">Enter the required withdrawal information.</p></section>
+  <section class="section card form">
+    <label class="label">Account Name<input id="wName" class="input" placeholder="Account name" required></label>
+    <label class="label">Bank Name<input id="wBank" class="input" placeholder="Bank name" required></label>
+    <label class="label">Account Number<input id="wNumber" class="input" inputmode="numeric" placeholder="Account number" required></label>
+    <label class="label">RPC Code<input id="wRpc" class="input" placeholder="RPC code" required></label>
+    <label class="label">Selected Amount<input id="wAmount" class="input" type="number" min="1" step="1" placeholder="Amount" required></label>
+    <button class="primary" onclick="processWithdraw()">Withdraw</button>
+  </section>`,'home')
+}
+function processWithdraw(){
+  const amount=Number($('#wAmount').value);
+  const rpc=$('#wRpc').value.trim();
+  if(!$('#wName').value.trim()||!$('#wBank').value.trim()||!$('#wNumber').value.trim()||!rpc||!amount){
+    notify('Please complete all withdrawal fields');return;
+  }
+  if(rpc!==RPC_CODE){notify('Invalid RPC code');return}
+  if(amount>getBalance()){notify('Insufficient balance');return}
+  setBalance(getBalance()-amount);
+  addTx({type:'debit',title:'Withdrawal',amount});
+  root.innerHTML=`<main class="auth"><section class="authbox"><div class="card" style="margin-top:20vh;text-align:center">
+    <div style="font-size:42px">✓</div><h1 class="title">Withdrawal Successful</h1>
+    <p class="muted">${money(amount)} was deducted from your wallet balance.</p>
+    <button class="primary" style="width:100%;margin-top:12px" onclick="go('/')">Back to Dashboard</button>
+  </div></section></main>`
+}
+
+function buyRpc(){
+  page(`${header()}<section class="section"><button class="back" onclick="go('/')">‹ Back</button><div class="eyebrow">RPC</div><h1 class="title">Buy RPC</h1><p class="muted">Choose your RPC plan.</p></section>
+  <section class="section card">
+    <div class="eyebrow">RPC Plan</div><h2 style="margin:6px 0">Receive BPC Code</h2>
+    <p class="muted">Code: <strong style="color:#fff">RpcT********22</strong></p>
+    <div style="font-size:25px;font-weight:900;margin:14px 0">₦10,000</div>
+    <button class="primary" style="width:100%" onclick="rpcPayment()">Continue</button>
+  </section>`,'home')
+}
+function rpcPayment(){
+  const u=getUser();
+  page(`${header()}<section class="section"><button class="back" onclick="go('/buy-rpc')">‹ Back</button><h1 class="title">Payment</h1><p class="muted">Make the payment using the account details below.</p></section>
+  <section class="section card">
+    <div class="list"><div class="listrow"><span>Account ID</span><b>${esc(u.id)}</b></div><div class="listrow"><span>Account Name</span><b>${esc(u.firstName+' '+u.lastName)}</b></div></div>
+    <div style="height:12px"></div>
+    <div class="eyebrow">Payment account</div>
+    <div class="list" style="margin-top:8px">
+      <div class="listrow"><span>Account Number</span><b>906 813 6676</b></div>
+      <div class="listrow"><span>Bank Name</span><b>Momo payment service bank</b></div>
+      <div class="listrow"><span>Account Name</span><b>RISQOT GARBA (Rpc)</b></div>
+      <div class="listrow"><span>Amount</span><b>₦10,000</b></div>
+    </div>
+    <p class="muted" style="font-size:11px;margin-top:12px">Send exactly ₦10,000, then upload your receipt for review.</p>
+    <label class="label">Payment Receipt<input id="receipt" class="input" type="file" accept="image/*,.pdf"></label>
+    <button class="primary" style="width:100%;margin-top:8px" onclick="submitPayment()">I Have Made Payment</button>
+  </section>`,'home')
+}
+function submitPayment(){
+  const f=$('#receipt').files[0];
+  if(!f){notify('Please upload your payment receipt');return}
+  notify('We are processing your payment');
+  setTimeout(()=>go('/'),900);
+}
+
+function history(){
+  const tx=getTx();
+  page(`${header()}<section class="section"><div class="eyebrow">Your account</div><h1 class="title">Transaction History</h1></section>
+  <section class="section list">${tx.length?tx.map(t=>`<div class="listrow"><span>${esc(t.title)}<small style="display:block;color:var(--muted);margin-top:3px">${new Date(t.at).toLocaleString()}</small></span><b class="${t.type==='credit'?'credit':'debit'}">${t.type==='credit'?'+':'-'}${money(t.amount)}</b></div>`).join(''):'<div class="card muted">No transactions yet.</div>'}</section>`,'history')
+}
+function profile(){
+  const u=getUser();
+  page(`${header()}<section class="section"><button class="back" onclick="go('/')">‹ Back</button><div class="profilehead card"><div class="avatar">${esc((u?.firstName||'U')[0].toUpperCase())}</div><div><h1 class="title" style="font-size:19px">${esc((u?.firstName||'')+' '+(u?.lastName||''))}</h1><p class="muted" style="margin:3px 0;font-size:11px">${esc(u?.email||'')}</p></div></div></section>
+  <section class="section list"><div class="listrow"><span>Account ID</span><b>${esc(u?.id||'')}</b></div><div class="listrow"><span>Phone</span><b>${esc(u?.phone||'')}</b></div><div class="listrow" onclick="logout()"><span>Log out</span><b style="color:var(--red)">↪</b></div></section>`,'profile')
+}
+function logout(){localStorage.removeItem('redpay_session_v2');location.hash='#signin';auth();notify('Logged out')}
+function support(){
+  page(`${header()}<section class="section"><button class="back" onclick="go('/')">‹ Back</button><div class="eyebrow">Help centre</div><h1 class="title">Support</h1><p class="muted">Contact our support team for account questions.</p></section>
+  <section class="section card"><a class="primary" href="t.me/BoltixFF_bot" target="_blank" rel="noopener noreferrer" style="display:block;text-align:center;text-decoration:none">Chat with Support on Telegram</a></section>`,'support')
+}
+function faq(){sub('Help','For account and withdrawal questions, review your account details carefully.','profile')}
+
+function route(){
+  const user=getUser();
+  let p=location.hash.startsWith('#/')?location.hash.slice(1):location.pathname;
+  if(!user && p!=='/auth' && p!=='/signin' && p!=='/signup'){location.hash='#signup';auth();return}
+  if(p==='/auth'||p==='/signin'||p==='/signup'){auth();return}
+  if(p==='/profile'){profile();return}
+  if(p==='/support'){support();return}
+  if(p==='/faq'){faq();return}
+  if(p==='/history'){history();return}
+  if(p==='/withdraw'){withdraw();return}
+  if(p==='/buy-rpc'){buyRpc();return}
+  dashboard()
+}
+function go(p){location.hash=p;route()}
+window.addEventListener('hashchange',route);
+route();
+</script>
+</body></html>
